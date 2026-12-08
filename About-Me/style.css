@@ -15,6 +15,14 @@
     --width-desktop: 1024px;
 }
 
+.profile-picture {
+    width: 300px;
+    border-radius: 100%;
+    background-color: var(--h1);
+    position: relative;
+    z-index: 1;
+}
+
 .about-me {
     display: flex;
     flex-direction: column;
@@ -40,7 +48,7 @@
     width: 65%;
 }
 
-.about-me-content h1{
+.about-me-content h1 {
     width: 100%;
     font-family: 'poppins', sans-serif;
     text-align: start;
@@ -48,9 +56,9 @@
     color: var(--h1);
 }
 
-.about-me-content p{
-  font-size: 1.1rem;
-  margin-bottom: 15px;
+.about-me-content p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
 }
 
 .about-me-content h3 {
@@ -64,7 +72,7 @@
 }
 
 .about-me-content h3::before {
-    content:" ";
+    content: " ";
     display: block;
     height: 2px;
     border-radius: 100px;
@@ -142,20 +150,42 @@
 
 /* Responsive Tablet */
 @media screen and (max-width: 768px) {
-    .about-me { margin-top: 100px; height: 100%; }
-    .about-me-row { flex-direction: column; gap: 50px;}
-    .about-me-content { width: 100%; }
-    .about-me-content h1 { white-space: wrap !important; }
-    .about-me-photo { width: 60%; }
+    .about-me {
+        margin-top: 100px;
+        height: 100%;
+    }
 
-    .skillset { height: 100%; }
-    .skillset h1 { white-space: wrap !important; }
-    .container-languages { width: 100%; }
+    .about-me-row {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .about-me-content {
+        width: 100%;
+    }
+
+    .about-me-content h1 {
+        white-space: wrap !important;
+    }
+
+    .about-me-photo {
+        width: 60%;
+    }
+
+    .skillset {
+        height: 100%;
+    }
+
+    .skillset h1 {
+        white-space: wrap !important;
+    }
+
+    .container-languages {
+        width: 100%;
+    }
 
 }
-  
-  
-  /* Responsive Mobile */
-@media screen and (max-width: 375px) {
-    
-}
+
+
+/* Responsive Mobile */
+@media screen and (max-width: 375px) {}
